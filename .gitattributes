@@ -1,0 +1,9 @@
+*.uasset -text -diff -merge
+*.umap -text -diff -merge
+*.wav -text
+*.png -text
+*.pdf -text -diff -merge
+*.cpp text eol=lf
+*.h text eol=lf
+*.py text eol=lf
+*.ps1 text eol=crlf

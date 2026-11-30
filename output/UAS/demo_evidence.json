@@ -1,0 +1,26 @@
+{
+  "duration_seconds": 192,
+  "mode": "actual packaged runtime, automated development simulation; no headset",
+  "segments": [
+    {
+      "map": "Gallery",
+      "start": 0,
+      "end": 307,
+      "audio": "Audio0.wav"
+    },
+    {
+      "map": "Forest",
+      "start": 308,
+      "end": 616,
+      "audio": "Audio1.wav"
+    },
+    {
+      "map": "Ruins",
+      "start": 617,
+      "end": 925,
+      "audio": "Audio2.wav"
+    }
+  ],
+  "audio": "Unreal master submix recorded per level, loudness normalized for clarity; no desktop/microphone audio",
+  "video": "Demo_UAS_Jejak_Dua_Dunia.mp4"
+}

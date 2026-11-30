@@ -1,0 +1,16 @@
+**/Binaries/
+**/Intermediate/
+**/DerivedDataCache/
+**/Saved/
+**/.vs/
+*.sln
+*.pdb
+*.log
+tmp/
+Week8_AR/
+Week9_UI/
+output/*
+!output/UAS/
+output/UAS/*.zip
+output/UAS/*.mp4
+Tools/UAS/*before*.jsonl

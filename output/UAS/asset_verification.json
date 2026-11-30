@@ -1,0 +1,320 @@
+{
+  "Gallery": {
+    "actors": 74,
+    "exhibits": [
+      {
+        "class": "BP_InfoExhibit_C",
+        "title": "GALERI ASAL",
+        "destination": "Gallery"
+      },
+      {
+        "class": "BP_ToggleExhibit_C",
+        "title": "CAHAYA DAN PARTIKEL",
+        "destination": "Gallery"
+      },
+      {
+        "class": "BP_ResetExhibit_C",
+        "title": "RESET REPLIKA",
+        "destination": "Gallery"
+      },
+      {
+        "class": "BP_PortalExhibit_C",
+        "title": "RUANG BERIKUTNYA",
+        "destination": "Forest"
+      },
+      {
+        "class": "BP_InfoExhibit_C",
+        "title": "RERUNTUHAN - DIORAMA",
+        "destination": "Gallery"
+      }
+    ],
+    "particles": [
+      "/Game/UAS/Particles/PS_Fireflies.PS_Fireflies",
+      "/Game/UAS/Particles/PS_WaterMist.PS_WaterMist",
+      "/Game/UAS/Particles/PS_GoldDust.PS_GoldDust",
+      "/Game/UAS/Particles/PS_GoldDust.PS_GoldDust",
+      "/Game/UAS/Particles/PS_GoldDust.PS_GoldDust",
+      "/Game/UAS/Particles/PS_Fireflies.PS_Fireflies",
+      "/Game/UAS/Particles/PS_WaterMist.PS_WaterMist",
+      "/Game/UAS/Particles/PS_GoldDust.PS_GoldDust"
+    ],
+    "audio": [
+      {
+        "sound": "/Game/UAS/Audio/SC_Forest_Music.SC_Forest_Music",
+        "spatial": false,
+        "attenuation": "None"
+      },
+      {
+        "sound": "/Game/UAS/Audio/SC_Forest_Ambience.SC_Forest_Ambience",
+        "spatial": true,
+        "attenuation": "<Object '/Game/UAS/Audio/SA_Exhibit.SA_Exhibit' (0x000001C3AFBA5000) Class 'SoundAttenuation'>"
+      },
+      {
+        "sound": "/Game/UAS/Audio/SC_Desert_Ambience.SC_Desert_Ambience",
+        "spatial": true,
+        "attenuation": "<Object '/Game/UAS/Audio/SA_Exhibit.SA_Exhibit' (0x000001C3AFBA5000) Class 'SoundAttenuation'>"
+      }
+    ],
+    "foliage_instances": 8,
+    "game_mode": "<Object '/Script/JejakDuaDunia.JejakGameMode' (0x000001C3918D1900) Class 'Class'>"
+  },
+  "Forest": {
+    "actors": 97,
+    "exhibits": [
+      {
+        "class": "BP_InfoExhibit_C",
+        "title": "HUTAN EMBUN",
+        "destination": "Gallery"
+      },
+      {
+        "class": "BP_PortalExhibit_C",
+        "title": "RUANG BERIKUTNYA",
+        "destination": "Ruins"
+      },
+      {
+        "class": "BP_ToggleExhibit_C",
+        "title": "CAHAYA DAN PARTIKEL",
+        "destination": "Gallery"
+      },
+      {
+        "class": "BP_ResetExhibit_C",
+        "title": "RESET REPLIKA",
+        "destination": "Gallery"
+      }
+    ],
+    "particles": [
+      "/Game/UAS/Particles/PS_Fireflies.PS_Fireflies",
+      "/Game/UAS/Particles/PS_Fireflies.PS_Fireflies",
+      "/Game/UAS/Particles/PS_GoldDust.PS_GoldDust",
+      "/Game/UAS/Particles/PS_GoldDust.PS_GoldDust",
+      "/Game/UAS/Particles/PS_WaterMist.PS_WaterMist",
+      "/Game/UAS/Particles/PS_GoldDust.PS_GoldDust",
+      "/Game/UAS/Particles/PS_WaterMist.PS_WaterMist"
+    ],
+    "audio": [
+      {
+        "sound": "/Game/UAS/Audio/SC_Forest_Ambience.SC_Forest_Ambience",
+        "spatial": true,
+        "attenuation": "<Object '/Game/UAS/Audio/SA_Exhibit.SA_Exhibit' (0x000001C3AFBA5000) Class 'SoundAttenuation'>"
+      },
+      {
+        "sound": "/Game/UAS/Audio/SC_Forest_Ambience.SC_Forest_Ambience",
+        "spatial": true,
+        "attenuation": "<Object '/Game/UAS/Audio/SA_Exhibit.SA_Exhibit' (0x000001C3AFBA5000) Class 'SoundAttenuation'>"
+      },
+      {
+        "sound": "/Game/UAS/Audio/SC_Forest_Music.SC_Forest_Music",
+        "spatial": false,
+        "attenuation": "None"
+      }
+    ],
+    "foliage_instances": 240,
+    "game_mode": "<Object '/Script/JejakDuaDunia.JejakGameMode' (0x000001C3918D1900) Class 'Class'>"
+  },
+  "Ruins": {
+    "actors": 112,
+    "exhibits": [
+      {
+        "class": "BP_ToggleExhibit_C",
+        "title": "CAHAYA DAN PARTIKEL",
+        "destination": "Gallery"
+      },
+      {
+        "class": "BP_PortalExhibit_C",
+        "title": "RUANG BERIKUTNYA",
+        "destination": "Gallery"
+      },
+      {
+        "class": "BP_InfoExhibit_C",
+        "title": "RERUNTUHAN SENJA",
+        "destination": "Gallery"
+      },
+      {
+        "class": "BP_ResetExhibit_C",
+        "title": "RESET REPLIKA",
+        "destination": "Gallery"
+      }
+    ],
+    "particles": [
+      "/Game/UAS/Particles/PS_WaterMist.PS_WaterMist",
+      "/Game/UAS/Particles/PS_GoldDust.PS_GoldDust",
+      "/Game/UAS/Particles/PS_Fireflies.PS_Fireflies",
+      "/Game/UAS/Particles/PS_WaterMist.PS_WaterMist",
+      "/Game/UAS/Particles/PS_Fireflies.PS_Fireflies",
+      "/Game/UAS/Particles/PS_GoldDust.PS_GoldDust",
+      "/Game/UAS/Particles/PS_GoldDust.PS_GoldDust"
+    ],
+    "audio": [
+      {
+        "sound": "/Game/UAS/Audio/SC_Desert_Music.SC_Desert_Music",
+        "spatial": false,
+        "attenuation": "None"
+      },
+      {
+        "sound": "/Game/UAS/Audio/SC_Desert_Ambience.SC_Desert_Ambience",
+        "spatial": true,
+        "attenuation": "<Object '/Game/UAS/Audio/SA_Exhibit.SA_Exhibit' (0x000001C3AFBA5000) Class 'SoundAttenuation'>"
+      },
+      {
+        "sound": "/Game/UAS/Audio/SC_Desert_Ambience.SC_Desert_Ambience",
+        "spatial": true,
+        "attenuation": "<Object '/Game/UAS/Audio/SA_Exhibit.SA_Exhibit' (0x000001C3AFBA5000) Class 'SoundAttenuation'>"
+      }
+    ],
+    "foliage_instances": 170,
+    "game_mode": "<Object '/Script/JejakDuaDunia.JejakGameMode' (0x000001C3918D1900) Class 'Class'>"
+  },
+  "blueprints": {
+    "/Game/UAS/Blueprints/BP_InfoExhibit.BP_InfoExhibit": {
+      "compiled": true,
+      "graphs": [
+        "UserConstructionScript",
+        "EventGraph"
+      ]
+    },
+    "/Game/UAS/Blueprints/BP_PortalExhibit.BP_PortalExhibit": {
+      "compiled": true,
+      "graphs": [
+        "UserConstructionScript",
+        "EventGraph"
+      ]
+    },
+    "/Game/UAS/Blueprints/BP_ResetExhibit.BP_ResetExhibit": {
+      "compiled": true,
+      "graphs": [
+        "UserConstructionScript",
+        "EventGraph"
+      ]
+    },
+    "/Game/UAS/Blueprints/BP_ToggleExhibit.BP_ToggleExhibit": {
+      "compiled": true,
+      "graphs": [
+        "UserConstructionScript",
+        "EventGraph"
+      ]
+    },
+    "/Game/Jejak/Blueprints/BP_DesertCacti.BP_DesertCacti": {
+      "compiled": true,
+      "graphs": [
+        "UserConstructionScript",
+        "EventGraph"
+      ]
+    },
+    "/Game/Jejak/Blueprints/BP_ForestCanopy.BP_ForestCanopy": {
+      "compiled": true,
+      "graphs": [
+        "UserConstructionScript",
+        "EventGraph"
+      ]
+    },
+    "/Game/Jejak/Blueprints/BP_ForestTrunks.BP_ForestTrunks": {
+      "compiled": true,
+      "graphs": [
+        "UserConstructionScript",
+        "EventGraph"
+      ]
+    },
+    "/Game/XRFramework/Blueprints/BP_AssetGuideline.BP_AssetGuideline": {
+      "compiled": true,
+      "graphs": [
+        "EventGraph"
+      ]
+    },
+    "/Game/XRFramework/Blueprints/BP_Grabbable_SmallCube.BP_Grabbable_SmallCube": {
+      "compiled": true,
+      "graphs": [
+        "UserConstructionScript",
+        "EventGraph"
+      ]
+    },
+    "/Game/XRFramework/Blueprints/BP_GrabComponent.BP_GrabComponent": {
+      "compiled": true,
+      "graphs": [
+        "TryGrab",
+        "TryRelease",
+        "SetShouldSimulateOnDrop",
+        "SetPrimitiveCompPhysics",
+        "GetHeldByHand",
+        "AttachParentToMotionController",
+        "EventGraph",
+        "OnGrabbed",
+        "OnDropped"
+      ]
+    },
+    "/Game/XRFramework/Blueprints/BP_Menu.BP_Menu": {
+      "compiled": true,
+      "graphs": [
+        "UserConstructionScript",
+        "SetWidgetInteractionReferences",
+        "GetWidgetInteractionComponent",
+        "SetMotionControllerReference",
+        "EventGraph",
+        "GetLastHitResult_ImpactPoint"
+      ]
+    },
+    "/Game/XRFramework/Blueprints/BP_Passthrough.BP_Passthrough": {
+      "compiled": true,
+      "graphs": [
+        "UserConstructionScript",
+        "HidePassthroughActors",
+        "IsAlphaBlendSupported",
+        "EventGraph"
+      ]
+    },
+    "/Game/XRFramework/Blueprints/BP_Pistol.BP_Pistol": {
+      "compiled": true,
+      "graphs": [
+        "UserConstructionScript",
+        "EventGraph"
+      ]
+    },
+    "/Game/XRFramework/Blueprints/BP_Projectile.BP_Projectile": {
+      "compiled": true,
+      "graphs": [
+        "UserConstructionScript",
+        "EventGraph"
+      ]
+    },
+    "/Game/XRFramework/Blueprints/BP_TeleportVisualizer.BP_TeleportVisualizer": {
+      "compiled": true,
+      "graphs": [
+        "UserConstructionScript",
+        "EventGraph"
+      ]
+    },
+    "/Game/XRFramework/Blueprints/BP_XRGameMode.BP_XRGameMode": {
+      "compiled": true,
+      "graphs": [
+        "UserConstructionScript",
+        "EventGraph"
+      ]
+    },
+    "/Game/XRFramework/Blueprints/BP_XRPawn.BP_XRPawn": {
+      "compiled": true,
+      "graphs": [
+        "UserConstructionScript",
+        "StartTeleportTrace",
+        "TeleportTrace",
+        "IsValidTeleportLocation",
+        "EndTeleportTrace",
+        "TryTeleport",
+        "GetGrabComponentNearMotionController",
+        "SnapTurn",
+        "ToggleMenu",
+        "EventGraph"
+      ]
+    },
+    "/Game/XRFramework/Blueprints/BPI_PawnAnim.BPI_PawnAnim": {
+      "compiled": true,
+      "graphs": [
+        "HideUnhideHand"
+      ]
+    },
+    "/Game/XRFramework/Blueprints/WBP_Menu.WBP_Menu": {
+      "compiled": true,
+      "graphs": [
+        "EventGraph"
+      ]
+    }
+  }
+}

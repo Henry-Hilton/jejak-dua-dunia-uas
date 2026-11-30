@@ -1,0 +1,9 @@
+{
+  "platform": "Windows x64",
+  "configuration": "Development",
+  "packaged_exe_sha256": "6ab6d99b9df04288fb8789f7c850e04e75922d2f384960e9e313ddc3fee08cbc",
+  "archive_sha256": "01626befb9005b285d97bc82230d50ec31d0aad67791159e44f1f9584381fd39",
+  "archive_bytes": 388675638,
+  "archive_crc_check": "passed",
+  "runtime_tests": "runtime-packaged.jsonl"
+}
